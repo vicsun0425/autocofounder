@@ -1,0 +1,28 @@
+{
+  "employee_name": "SEO Content Employee",
+  "version": "1.0.0",
+  
+  "openai_api_key": "YOUR_API_KEY_HERE",
+  
+  "cms": {
+    "type": "wordpress",
+    "url": "https://your-site.com",
+    "username": "your_username",
+    "app_password": "your_app_password"
+  },
+  
+  "keywords_file": "data/keywords.json",
+  
+  "schedule": {
+    "time": "09:00",
+    "timezone": "Asia/Shanghai",
+    "max_articles_per_day": 1
+  },
+  
+  "content_settings": {
+    "min_word_count": 1500,
+    "target_reading_level": "grade_8",
+    "include_faqs": true,
+    "include_table_of_contents": true
+  }
+}
